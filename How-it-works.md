@@ -23,7 +23,7 @@ $property
 | array\|\<Object\>[]| Array of *\<Object\>* instance. The _\<Object\>_ should be the class to use. |
 | DateTime       | Instance of \DateTime class                                             |
 
-See [Parsers](https://github.com/rafrsr/lib-array2object/)
+See [Parsers](https://github.com/rafrsr/lib-array2object/wiki/Parsers)
 
 ### Property Names
 
@@ -31,7 +31,7 @@ By default property names are compared using some versions of the same property 
 
 `$propertyName -> 'propertyName' -> 'property_name' -> propertyname`
 
-See [Matchers](https://github.com/rafrsr/lib-array2object/)
+See [Matchers](https://github.com/rafrsr/lib-array2object/wiki/Matchers)
 
 ### Set Object Value
 
@@ -41,5 +41,5 @@ Bu default setters methods are required to set the property value, otherwise the
 public function setPropertyName()
 ````
 
-See [Writers](https://github.com/rafrsr/lib-array2object/)
+See [Writers](https://github.com/rafrsr/lib-array2object/wiki/Writers)
 
