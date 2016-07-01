@@ -1,4 +1,4 @@
-The library brings two interfaces to use when create array or object, can use one of them or both. Interfaces are used to override the way some object are parsed.
+The library brings two interfaces to use when create array or object, can use one of them or both. Interfaces are used to override the way that some object are parsed. Can use object with interfaces and without them, can mix these objects or create relations between them. The interface only are used on objects implementing it, otherwise the library try to parse the object using the given context.
 
 #### Rafrsr\LibArray2Object\Object2ArrayInterface
 
