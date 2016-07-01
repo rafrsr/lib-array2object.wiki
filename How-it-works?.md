@@ -21,6 +21,7 @@ $property
 | array          | An array with arbitrary keys, and values.                               |
 | array\|\<type\>[]| Array of *\<Type\>*. The _\<type\>_ should be one scalar type. |
 | array\|\<Object\>[]| Array of *\<Object\>* instance. The _\<Object\>_ should be the class to use. |
+| array\|\<Object\>[]\|[]| issue [#1](https://github.com/rafrsr/lib-array2object/issues/1)  |
 | DateTime       | Instance of \DateTime class                                             |
 
 See [Parsers](https://github.com/rafrsr/lib-array2object/wiki/Parsers)
